@@ -1,0 +1,6 @@
+{
+  "name": "Xiangli Corporation (Beta)",
+  "description": "Premium Crypto & Asset Portfolio Tracker and Market Explorer",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
